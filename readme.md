@@ -21,6 +21,7 @@
   - [Databases](#databases)
 - [Libraries](#libraries)
   - [OS identification](#os-identification)
+  - [Linting](#linting)
   - [Shell](#shell)
   - [Environment](#environment)
   - [Filesystem](#filesystem)
@@ -85,6 +86,10 @@
 - [getos](https://github.com/retrohacker/getos) - Retrieve the current OS, including Linux distribution.
 - [os-name](https://github.com/sindresorhus/os-name) - Get the name of the current operating system.
 - [systeminformation](https://github.com/sebhildebrandt/systeminformation) - Hardware/software system information.
+
+### Linting
+
+- [winproof](https://github.com/yehonatanshalit/winproof) - Find Node.js code that breaks on Windows, from any OS. Command line tool, ESLint plugin and GitHub Action.
 
 ### Shell
 
