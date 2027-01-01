@@ -49,6 +49,7 @@
 - [nvm](https://github.com/creationix/nvm) / [n](https://github.com/tj/n) - Node version manager for macOS/Linux.
 - [npm-windows-upgrade](https://github.com/felixrieseberg/npm-windows-upgrade) - Upgrade npm on Windows.
 - [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools) - Install C++ Build Tools for Windows using npm.
+- [winproof](https://github.com/yehonatanshalit/winproof) - Find Node.js code that breaks on Windows, from any OS. Command line tool, ESLint plugin and GitHub Action.
 
 ### Continuous integration
 
